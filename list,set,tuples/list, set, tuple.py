@@ -1,4 +1,5 @@
 # collection = single variable used to store multiple values.
+
 # List = [] ordered and changable. Duplicates ok
 #set = {} unordered and immutable, but add/remove OK. NO duplicates
 #tuple = () ordered and unchangable. Duplicates ok faster

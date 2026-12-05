@@ -19,37 +19,28 @@ question_num = 0
 score = 0
 
 for question in questions:
+    print("-----------------------------------------------")
     print(question)
-    print("-------------------------")
     for option in options[question_num]:
         print(option)
 
-    guess = input("Enter (A,B,C,D)").upper()
+    guess = input("Enter (A. B. C. D.). ").upper()
     guesses.append(guess)
     if guess == answers[question_num]:
         score += 1
-        print("CORRECT!")
+        print("Correct!")
     else:
-        print("INCORRECT!")
-        print(f"{answers[question_num]} is the correct answer.")
+        print("Incorrect")
+        print(f"{answers[question_num]} is the correct answer")
+    question_num += 1
 
-    question_num +=1
+print("---------------------------------------")
+print("              RESULTS                    ")
+print("----------------------------------------")
 
-print("-------------------")
-print("     RESULTS       ")
-print("-------------------")
-
-print("answers: ", end="")
-for answer in answers:
-        print(answer , end =" ")
+print(f"Your answers:           {guesses}")
 print()
+print(f"Correct answers:        {answers}")
 
-print("guesses: ",end="")
-for guess in guesses:
-        print(guess, end =" ")
-print()
-
-score = int(score / len(questions) * 100)
-print(f"Your score is {score}%")
-
-        
+total = (score/len(questions)) * 100
+print(f"Your Final score is {total}%")
