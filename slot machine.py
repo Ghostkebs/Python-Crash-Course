@@ -33,7 +33,7 @@ def main():
     balance = 100
 
     print("===================================")
-    print("Welcome to Oython Slots")
+    print("Welcome to Python Slots")
     print("Symbols:🍒 🍉⭐🔔🥭")
     print("===================================")
 
